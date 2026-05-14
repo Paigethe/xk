@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f0c29;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#302b63;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#24243e;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg8)"/>
+  <!-- 代码窗口 -->
+  <rect x="50" y="80" width="300" height="280" fill="#1e1e1e" rx="8"/>
+  <!-- 窗口标题栏 -->
+  <rect x="50" y="80" width="300" height="30" fill="#323232" rx="8"/>
+  <rect x="50" y="105" width="300" height="5" fill="#323232"/>
+  <!-- 窗口按钮 -->
+  <circle cx="75" cy="95" r="6" fill="#ff5f56"/>
+  <circle cx="95" cy="95" r="6" fill="#ffbd2e"/>
+  <circle cx="115" cy="95" r="6" fill="#27c93f"/>
+  <!-- 代码行 -->
+  <text x="70" y="150" font-family="monospace" font-size="14" fill="#569cd6">function <text fill="#dcdcaa">dream</text>() {</text>
+  <text x="90" y="175" font-family="monospace" font-size="14" fill="#d4d4d4">while (<text fill="#569cd6">true</text>) {</text>
+  <text x="110" y="200" font-family="monospace" font-size="14" fill="#d4d4d4">keep<t fill="#569cd6">Learning</text>();</text>
+  <text x="110" y="225" font-family="monospace" font-size="14" fill="#d4d4d4">never<t fill="#569cd6">GiveUp</text>();</text>
+  <text x="90" y="250" font-family="monospace" font-size="14" fill="#d4d4d4">}</text>
+  <text x="70" y="275" font-family="monospace" font-size="14" fill="#d4d4d4">}</text>
+  <!-- 光标 -->
+  <rect x="90" y="290" width="10" height="18" fill="#4ec9b0">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+  <!-- 标题 -->
+  <text x="200" y="450" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="32" fill="#fff" font-weight="bold">程序员的进击之路</text>
+  <text x="200" y="485" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="16" fill="#e0e0e0">码农小哥 · 散文</text>
+  <text x="200" y="520" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="14" fill="#4ec9b0">从入门到精通</text>
+</svg>

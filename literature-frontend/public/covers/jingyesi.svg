@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#16213e;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg1)"/>
+  <!-- 月亮 -->
+  <circle cx="200" cy="180" r="60" fill="#f5f5dc" opacity="0.9" filter="url(#glow)"/>
+  <!-- 星星 -->
+  <circle cx="80" cy="100" r="2" fill="#fff" opacity="0.8"/>
+  <circle cx="320" cy="80" r="2" fill="#fff" opacity="0.8"/>
+  <circle cx="50" cy="200" r="1.5" fill="#fff" opacity="0.6"/>
+  <circle cx="350" cy="180" r="1.5" fill="#fff" opacity="0.6"/>
+  <circle cx="120" cy="60" r="1" fill="#fff" opacity="0.7"/>
+  <circle cx="280" cy="120" r="1" fill="#fff" opacity="0.7"/>
+  <!-- 窗户轮廓 -->
+  <rect x="100" y="300" width="200" height="180" fill="none" stroke="#8b7355" stroke-width="8"/>
+  <line x1="200" y1="300" x2="200" y2="480" stroke="#8b7355" stroke-width="4"/>
+  <line x1="100" y1="390" x2="300" y2="390" stroke="#8b7355" stroke-width="4"/>
+  <!-- 标题 -->
+  <text x="200" y="530" text-anchor="middle" font-family="Noto Serif SC, serif" font-size="36" fill="#e8e8e8" font-weight="bold">静夜思</text>
+  <text x="200" y="560" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="18" fill="#a0a0a0">李白 · 经典诗歌</text>
+</svg>

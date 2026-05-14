@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a0e0e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a0a0a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg2)"/>
+  <!-- 酒杯 -->
+  <ellipse cx="200" cy="200" rx="80" ry="30" fill="none" stroke="#c9a227" stroke-width="4"/>
+  <path d="M120 200 L130 350 L270 350 L280 200" fill="none" stroke="#c9a227" stroke-width="4"/>
+  <ellipse cx="200" cy="350" rx="70" ry="15" fill="none" stroke="#c9a227" stroke-width="4"/>
+  <!-- 酒杯底座 -->
+  <rect x="190" y="350" width="20" height="40" fill="#c9a227"/>
+  <ellipse cx="200" cy="390" rx="40" ry="10" fill="#c9a227"/>
+  <!-- 水波纹 -->
+  <path d="M130 210 Q160 220 190 210 Q220 200 250 210" fill="none" stroke="#c9a227" stroke-width="2" opacity="0.5"/>
+  <path d="M140 225 Q170 235 200 225 Q230 215 260 225" fill="none" stroke="#c9a227" stroke-width="2" opacity="0.3"/>
+  <!-- 标题 -->
+  <text x="200" y="480" text-anchor="middle" font-family="Noto Serif SC, serif" font-size="36" fill="#e8e8e8" font-weight="bold">将进酒</text>
+  <text x="200" y="510" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="18" fill="#a0a0a0">李白 · 经典诗歌</text>
+  <text x="200" y="540" text-anchor="middle" font-family="Noto Serif SC, serif" font-size="16" fill="#c9a227" font-style="italic">君不见黄河之水天上来</text>
+</svg>

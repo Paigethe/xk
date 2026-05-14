@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#722F37;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3E1619;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg4)"/>
+  <!-- 石头 -->
+  <ellipse cx="200" cy="400" rx="120" ry="80" fill="#8b4513" opacity="0.8"/>
+  <ellipse cx="200" cy="380" rx="100" ry="60" fill="#a0522d" opacity="0.9"/>
+  <!-- 宝玉轮廓 -->
+  <circle cx="200" cy="340" r="40" fill="#ff6b6b" opacity="0.9"/>
+  <text x="200" y="350" text-anchor="middle" font-family="serif" font-size="24" fill="#fff">玉</text>
+  <!-- 花朵装饰 -->
+  <circle cx="80" cy="150" r="15" fill="#ffb6c1" opacity="0.7"/>
+  <circle cx="320" cy="150" r="15" fill="#ffb6c1" opacity="0.7"/>
+  <circle cx="100" cy="200" r="10" fill="#ff69b4" opacity="0.6"/>
+  <circle cx="300" cy="200" r="10" fill="#ff69b4" opacity="0.6"/>
+  <!-- 楼阁轮廓 -->
+  <rect x="100" y="80" width="200" height="120" fill="none" stroke="#d4af37" stroke-width="2" opacity="0.6"/>
+  <polygon points="100,80 200,40 300,80" fill="none" stroke="#d4af37" stroke-width="2" opacity="0.6"/>
+  <!-- 标题 -->
+  <text x="200" y="530" text-anchor="middle" font-family="Noto Serif SC, serif" font-size="40" fill="#e8e8e8" font-weight="bold">红楼梦</text>
+  <text x="200" y="565" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="18" fill="#a0a0a0">曹雪芹 · 古典小说</text>
+</svg>

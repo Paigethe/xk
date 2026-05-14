@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg9" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a8e6cf;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3d9970;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg9)"/>
+  <!-- 水波 -->
+  <path d="M0 350 Q100 320 200 350 Q300 380 400 350 L400 600 L0 600 Z" fill="#4a9c7d" opacity="0.6"/>
+  <path d="M0 380 Q100 350 200 380 Q300 410 400 380 L400 600 L0 600 Z" fill="#5a8c6d" opacity="0.5"/>
+  <!-- 乌篷船 -->
+  <path d="M120 320 Q150 290 250 290 Q280 290 290 320 Z" fill="#5a3a1a"/>
+  <path d="M140 290 L140 250 L200 250 L200 290" fill="#4a2a0a"/>
+  <!-- 船夫 -->
+  <circle cx="170" cy="235" r="12" fill="#d4a574"/>
+  <rect x="162" y="247" width="16" height="25" fill="#3a5a8a"/>
+  <!-- 撑杆 -->
+  <line x1="200" y1="280" x2="280" y2="200" stroke="#5a3a1a" stroke-width="4"/>
+  <!-- 柳树 -->
+  <path d="M320 200 Q300 150 310 100" fill="none" stroke="#3a5a2a" stroke-width="3"/>
+  <ellipse cx="305" cy="110" rx="15" ry="25" fill="#4a7a3a" opacity="0.7"/>
+  <ellipse cx="325" cy="105" rx="12" ry="30" fill="#4a7a3a" opacity="0.6"/>
+  <!-- 雨滴 -->
+  <line x1="80" y1="150" x2="80" y2="170" stroke="#5a8c8c" stroke-width="2" opacity="0.5"/>
+  <line x1="120" y1="130" x2="120" y2="150" stroke="#5a8c8c" stroke-width="2" opacity="0.4"/>
+  <line x1="350" y1="160" x2="350" y2="180" stroke="#5a8c8c" stroke-width="2" opacity="0.5"/>
+  <!-- 标题 -->
+  <text x="200" y="530" text-anchor="middle" font-family="Noto Serif SC, serif" font-size="36" fill="#fff" font-weight="bold">江南烟雨</text>
+  <text x="200" y="565" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="16" fill="#e0f0e0">雨巷诗人 · 现代诗歌</text>
+</svg>
